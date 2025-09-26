@@ -2,3 +2,8 @@
 .env
 __pycache__
 data/
+
+# Virtual environments
+venv/
+env/
+new_chatbot/
